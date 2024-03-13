@@ -1,6 +1,6 @@
 # Flutter Coding Guide
 
-Created By: David/변동언
+Created By: kazoh/변동언<br>
 Created: 2023년 10월 6일 오전 11:23
 
 # 1.  코딩 스타일
