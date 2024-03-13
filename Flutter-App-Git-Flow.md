@@ -94,7 +94,7 @@ $ brew install gh
 작업이 완료되면 feature 브랜치를 develop에 merge한 후 아래 명령어로 빌드한다.
 
 ```jsx
-$ gh workflow run deploy-dev --ref develop -F version=1.0.5
+$ gh workflow run deploy-dev --ref develop -F version=0.0.3
 ```
 
 버전은 해당 빌드의 버전을 입력한다.
@@ -102,7 +102,7 @@ $ gh workflow run deploy-dev --ref develop -F version=1.0.5
 자신이 작업한 피처만 빌드하고 싶은 경우에는 아래와 같이 참조 브랜치를 feature/[jira 이슈 번호]로 입력한다.
 
 ```jsx
-$ gh workflow run deploy-dev --ref feature/PER-2206 -F version=1.0.5
+$ gh workflow run deploy-dev --ref feature/AMA-2206 -F version=0.0.3
 ```
 
 ## 2-3. QA용 빌드
@@ -110,7 +110,7 @@ $ gh workflow run deploy-dev --ref feature/PER-2206 -F version=1.0.5
 버전이 완료된 후 release 브랜치가 생성되면 아래 명령어로 빌드한다.
 
 ```jsx
-$ gh workflow run deploy-qa --ref release/release-1.0.5 -F version=1.0.5
+$ gh workflow run deploy-qa --ref release/release-0.0.3 -F version=0.0.3
 ```
 
 브랜치 이름은 생성된 release/release-xxx.xxx.xxx 브랜치를 입력한다.
@@ -122,7 +122,7 @@ $ gh workflow run deploy-qa --ref release/release-1.0.5 -F version=1.0.5
 QA가 완료된 후 release 브랜치를 main에 merge한 후 스토어에 배포하기 위한 빌드를 한다.
 
 ```jsx
-$ gh workflow run deploy-prod --ref main -F version=1.0.5+78
+$ gh workflow run deploy-prod --ref main -F version=0.0.3+3
 ```
 
 버전은 해당 빌드의 버전을 입력한다.
