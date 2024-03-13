@@ -1,11 +1,11 @@
 # Flutter App Git Flow
 
-Created By: David/변동언
+Created By: kazoh/변동언<br>
 Created: 2023년 10월 6일 오후 8:40
 
 # 1.  브랜치 전략
 
-![스크린샷 2023-11-22 오전 11.59.51.png](Flutter%20App%20Git%20Flow%2068ef205c0aef466f8491b2d688a4a2e0/%25E1%2584%2589%25E1%2585%25B3%25E1%2584%258F%25E1%2585%25B3%25E1%2584%2585%25E1%2585%25B5%25E1%2586%25AB%25E1%2584%2589%25E1%2585%25A3%25E1%2586%25BA_2023-11-22_%25E1%2584%258B%25E1%2585%25A9%25E1%2584%258C%25E1%2585%25A5%25E1%2586%25AB_11.59.51.png)
+![git flow](https://github.com/meteora-games/alpha_male_wiki/blob/main/photo_2024-03-13%2003.06.32.jpeg)
 
 ## 1-1. main
 
