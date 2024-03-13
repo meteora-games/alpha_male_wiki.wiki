@@ -1,1 +1,1 @@
-Welcome to the alpha_male_wiki wiki!
+슈퍼덤벨 위키 입니다.
