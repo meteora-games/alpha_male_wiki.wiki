@@ -225,7 +225,7 @@ abstract class Picture ...
 
 [MVVM Pattern in Flutter 2 - Domain, Repository, DataSource](https://velog.io/@mm723/MVVM-Pattern-in-Flutter-2)
 
-
+![MVVM](https://github.com/meteora-games/alpha_male_wiki/blob/main/photo_2024-03-13%2003.06.23.jpeg)
 
 ## 3-1. View
 
