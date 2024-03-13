@@ -1,6 +1,6 @@
 # CI/CD 가이드
 
-Created By: David/변동언<br>
+Created By: kazoh/변동언<br>
 Created: 2024년 1월 19일 오후 6:48
 
 ## 1. 개요 [#](https://handbook.localley.com/internal/dept/engineering/dev/guideline/ci-cd-guide/#1-%ea%b0%9c%ec%9a%94)
